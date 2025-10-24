@@ -1,0 +1,846 @@
+@font-face {
+  font-family: "Chillax";
+  src: url(./Chillax-Regular.ttf);
+}
+@font-face {
+  font-family: "Satoshi";
+  src: url(./Satoshi-Light.ttf);
+}
+@font-face {
+  font-family: "Roboto";
+  src: url(./Roboto-Mono.ttf);
+}
+:root {
+  --primary-color: #ad9d49;
+  --background-color: #121212;
+  --accent-color: #1e1e1e;
+  --heading-color: #f4f2ed;
+  --text-color: #f4f2ed99;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  font-size: clamp(14px, 1vw, 18px);
+}
+
+body {
+  background-color: var(--background-color);
+}
+
+main {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0rem;
+  align-items: center;
+}
+main .view1 {
+  max-width: 1980px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem;
+}
+main .view1 .top {
+  width: 100%;
+}
+main .view1 .top img {
+  width: 100%;
+  border-radius: 0.7rem;
+}
+main .view1 .bottom {
+  width: 100%;
+  background-color: var(--accent-color);
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+  padding: 2rem 2rem;
+  border-radius: 0.7rem;
+}
+main .view1 .bottom .label {
+  font-family: "Roboto";
+  color: var(--heading-color);
+  text-transform: uppercase;
+  letter-spacing: 0.02rem;
+  font-size: 1rem;
+  opacity: 0.9;
+}
+main .view1 .bottom .text {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+main .view1 .bottom .text h1 {
+  color: var(--heading-color);
+  font-family: "Chillax";
+  font-size: 2.7rem;
+  text-transform: uppercase;
+  font-weight: 100;
+  line-height: 1.2;
+}
+main .view1 .bottom .text p {
+  font-family: "Satoshi";
+  color: var(--text-color);
+  font-size: 1.6rem;
+  width: 100%;
+  line-height: 1.5;
+}
+main .view1 .bottom .text button {
+  font-family: "Roboto";
+  color: var(--heading-color);
+  text-transform: uppercase;
+  letter-spacing: 0.03rem;
+  font-size: 1rem;
+  opacity: 0.9;
+  background: none;
+  border: none;
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+main .view1 .bottom .text button i {
+  width: -moz-fit-content;
+  width: fit-content;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background-color: #292929;
+  border-radius: 50%;
+  border: 1px solid rgba(244, 242, 237, 0.3921568627);
+  font-size: 18px;
+}
+main .values {
+  max-width: 1980px;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  padding: 2rem 2rem;
+  gap: 2rem;
+}
+main .values div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+main .values div span {
+  font-family: "Roboto";
+  color: var(--text-color);
+  text-transform: uppercase;
+  letter-spacing: 0.02rem;
+  font-size: 1rem;
+}
+main .values div p {
+  font-family: "Chillax";
+  color: var(--heading-color);
+  font-size: 2.7rem;
+  text-transform: uppercase;
+  font-weight: 100;
+  line-height: 1.2;
+  margin-top: 0.5rem;
+}
+main .view2,
+main .view3 {
+  max-width: 1980px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  flex-direction: column-reverse;
+  padding: 1rem;
+}
+main .view2 .bottom,
+main .view3 .bottom {
+  width: 100%;
+}
+main .view2 .bottom img,
+main .view3 .bottom img {
+  width: 100%;
+  border-radius: 0.7rem;
+}
+main .view2 .top,
+main .view3 .top {
+  width: 100%;
+  background-color: var(--accent-color);
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+  padding: 2rem 2rem;
+  border-radius: 0.7rem;
+}
+main .view2 .top .label,
+main .view3 .top .label {
+  font-family: "Roboto";
+  color: var(--heading-color);
+  text-transform: uppercase;
+  letter-spacing: 0.02rem;
+  font-size: 1rem;
+  opacity: 0.9;
+}
+main .view2 .top .text,
+main .view3 .top .text {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+main .view2 .top .text h1,
+main .view3 .top .text h1 {
+  color: var(--heading-color);
+  font-family: "Chillax";
+  font-size: 2.4rem;
+  text-transform: uppercase;
+  font-weight: 100;
+  line-height: 1.2;
+}
+main .view2 .top .text p,
+main .view3 .top .text p {
+  font-family: "Satoshi";
+  color: var(--text-color);
+  font-size: 1.2rem;
+  width: 90%;
+  line-height: 1.5;
+}
+main .view2 .top .text button,
+main .view3 .top .text button {
+  font-family: "Roboto";
+  color: var(--heading-color);
+  text-transform: uppercase;
+  letter-spacing: 0.03rem;
+  font-size: 1rem;
+  opacity: 0.9;
+  background: none;
+  border: none;
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+main .view2 .top .text button i,
+main .view3 .top .text button i {
+  width: -moz-fit-content;
+  width: fit-content;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background-color: #292929;
+  border-radius: 50%;
+  border: 1px solid rgba(244, 242, 237, 0.3921568627);
+  font-size: 18px;
+}
+main .team {
+  max-width: 1980px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem 1.5rem;
+}
+main .team .head {
+  padding-left: 1rem;
+  display: flex;
+}
+main .team .head h2 {
+  color: var(--heading-color);
+  font-family: "Chillax";
+  font-size: 2.3rem;
+  text-transform: uppercase;
+  font-weight: 100;
+  line-height: 1.2;
+}
+main .team .head button {
+  display: none;
+}
+main .team .members {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 1fr 1fr 1fr;
+  gap: 1rem;
+}
+main .team .members .member1,
+main .team .members .member2,
+main .team .members .member3 {
+  width: 100%;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  gap: 0rem;
+  aspect-ratio: 1/1;
+  background-size: cover;
+  justify-content: space-between;
+  padding: 1rem;
+  border-radius: 0.7rem;
+  align-items: center;
+}
+main .team .members .member1 div:nth-child(1),
+main .team .members .member2 div:nth-child(1),
+main .team .members .member3 div:nth-child(1) {
+  width: 100%;
+  color: var(--text-color);
+  display: flex;
+  gap: 0.8rem;
+  justify-content: end;
+  padding: 1rem 1rem 0rem 0rem;
+}
+main .team .members .member1 div:nth-child(1) i,
+main .team .members .member2 div:nth-child(1) i,
+main .team .members .member3 div:nth-child(1) i {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.5215686275);
+  border-radius: 50%;
+  font-size: 1.3rem;
+  background-color: var(--background-color);
+}
+main .team .members .member1 div:nth-child(2),
+main .team .members .member2 div:nth-child(2),
+main .team .members .member3 div:nth-child(2) {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.3rem 1rem;
+  border-radius: 0.6rem;
+  -webkit-backdrop-filter: blur(3rem);
+          backdrop-filter: blur(3rem);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+main .team .members .member1 div:nth-child(2) p:nth-child(1),
+main .team .members .member2 div:nth-child(2) p:nth-child(1),
+main .team .members .member3 div:nth-child(2) p:nth-child(1) {
+  color: var(--heading-color);
+  font-family: "Chillax";
+  font-size: 1.5rem;
+  text-transform: uppercase;
+}
+main .team .members .member1 div:nth-child(2) p:nth-child(2),
+main .team .members .member2 div:nth-child(2) p:nth-child(2),
+main .team .members .member3 div:nth-child(2) p:nth-child(2) {
+  font-family: "Roboto";
+  font-size: 1rem;
+  line-height: 1.5;
+  text-transform: uppercase;
+  color: var(--heading-color);
+}
+main .team .members .member1 {
+  background-image: url("https://assets-global.website-files.com/63cffb7c16ab3347fc9734c8/63d2ccbd7d003dfb6a1bdecb_team-01.webp");
+}
+main .team .members .member2 {
+  background-image: url("https://assets-global.website-files.com/63cffb7c16ab3347fc9734c8/63d2ccbd2e12fa747e999689_team-02.webp");
+}
+main .team .members .member3 {
+  background-image: url("https://assets-global.website-files.com/63cffb7c16ab3347fc9734c8/63d2ccbdc1f945f817bf4fd7_team-03.webp");
+}
+main .view4 {
+  max-width: 1980px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem;
+}
+main .view4 .top {
+  width: 100%;
+}
+main .view4 .top img {
+  width: 100%;
+  border-radius: 0.7rem;
+}
+main .view4 .bottom {
+  width: 100%;
+  background-color: var(--accent-color);
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+  padding: 2rem 2rem;
+  border-radius: 0.7rem;
+}
+main .view4 .bottom .label {
+  font-family: "Roboto";
+  color: var(--heading-color);
+  text-transform: uppercase;
+  letter-spacing: 0.02rem;
+  font-size: 1rem;
+  opacity: 0.7;
+  margin-bottom: 0.5rem;
+}
+main .view4 .bottom div h1 {
+  color: var(--heading-color);
+  font-family: "Chillax";
+  font-size: 2.4rem;
+  text-transform: uppercase;
+  font-weight: 100;
+  line-height: 1.2;
+}
+main .view4 .bottom .text {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+main .view4 .bottom .text button {
+  font-family: "Roboto";
+  color: var(--heading-color);
+  text-transform: uppercase;
+  letter-spacing: 0.03rem;
+  font-size: 1rem;
+  opacity: 0.9;
+  background: none;
+  border: none;
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+main .view4 .bottom .text button i {
+  width: -moz-fit-content;
+  width: fit-content;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background-color: #292929;
+  border-radius: 50%;
+  border: 1px solid rgba(244, 242, 237, 0.3921568627);
+  font-size: 18px;
+  rotate: 225deg;
+}
+main .contact {
+  max-width: 1980px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem;
+  border-radius: 0.5rem;
+}
+main .contact div {
+  border-radius: 0.7rem;
+  background-color: #cebd63;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+main .contact div div {
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+main .contact div div .label {
+  font-family: "Roboto";
+  color: var(--background-color);
+  text-transform: uppercase;
+  letter-spacing: 0.02rem;
+  font-size: 1rem;
+  opacity: 0.9;
+}
+main .contact div div h2 {
+  color: var(--background-color);
+  font-family: "Chillax";
+  font-size: 2.9rem;
+  text-transform: uppercase;
+  font-weight: 200;
+  line-height: 1;
+  text-align: left;
+}
+main .contact div button {
+  width: 100%;
+  background-color: var(--background-color);
+  color: var(--heading-color);
+  font-family: "Roboto";
+  padding: 1rem;
+  text-align: center;
+  text-transform: uppercase;
+  font-size: 1rem;
+  letter-spacing: 0.03rem;
+  border-radius: 0.7rem;
+}
+main footer {
+  max-width: 1980px;
+  width: 100%;
+  padding: 1rem 1rem;
+  border-radius: 0.5rem;
+  display: grid;
+  grid-template-columns: 100%;
+  grid-template-rows: 12% 80% 8%;
+  grid-template-areas: "left" "top-right" "bottom-right";
+  gap: 1rem;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+}
+main footer .left {
+  background-color: var(--accent-color);
+  width: 100%;
+  grid-area: left;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  padding: 1.5rem 2rem;
+  border-radius: 0.7rem;
+}
+main footer .left img {
+  width: 15%;
+}
+main footer .left div {
+  width: 100%;
+  color: var(--text-color);
+  display: flex;
+  gap: 0.8rem;
+  justify-content: start;
+  padding: 1rem 1rem 0rem 0rem;
+}
+main footer .left div i {
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.5215686275);
+  border-radius: 50%;
+  font-size: 1rem;
+  background-color: #2e2e2e;
+  color: white;
+}
+main footer .top-right {
+  background-color: var(--accent-color);
+  border-radius: 0.7rem;
+  width: 100%;
+  grid-area: top-right;
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+  justify-content: space-between;
+  padding: 2rem 2rem 5rem 2rem;
+}
+main footer .top-right ul h3 {
+  font-family: "Chillax";
+  color: #f4f2ed;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+  font-size: 1.5rem;
+}
+main footer .top-right ul li {
+  list-style-type: none;
+  font-family: "Roboto";
+  color: var(--heading-color);
+  letter-spacing: 0.02rem;
+  font-size: 1rem;
+  opacity: 0.6;
+  margin-top: 1.8rem;
+}
+main footer .top-right ul .more {
+  background-color: #cebd63;
+  opacity: 1;
+  padding: 0.9rem 1.2rem;
+  border-radius: 0.5rem;
+  color: var(--background-color);
+  font-size: 0.8rem;
+  width: 43%;
+}
+main footer .bottom-right {
+  width: 100%;
+  grid-area: bottom-right;
+  background-color: var(--accent-color);
+  border-radius: 0.7rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 1rem;
+}
+main footer .bottom-right p {
+  font-family: "Roboto";
+  color: var(--heading-color);
+  letter-spacing: 0.02rem;
+  font-size: 0.8rem;
+  opacity: 0.6;
+}
+main footer .bottom-right p span {
+  text-decoration: underline;
+  opacity: 1 !important;
+}
+main footer .bottom-right button {
+  font-family: "Roboto";
+  color: var(--heading-color);
+  text-transform: uppercase;
+  letter-spacing: 0.03rem;
+  font-size: 0.8rem;
+  opacity: 0.9;
+  background: none;
+  border: none;
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+main footer .bottom-right button i {
+  width: -moz-fit-content;
+  width: fit-content;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  background-color: #292929;
+  border-radius: 50%;
+  border: 1px solid rgba(244, 242, 237, 0.3921568627);
+  font-size: 14px;
+}
+
+@media (min-width: 1440px) {
+  main .view1 {
+    flex-direction: row;
+    padding: 1rem 3.5rem;
+  }
+  main .view1 .bottom,
+  main .view1 .top {
+    width: 50%;
+  }
+  main .view1 .bottom {
+    padding: 3.5rem;
+    justify-content: space-between;
+  }
+  main .view1 .bottom .label {
+    font-size: 0.8rem;
+  }
+  main .view1 .bottom .text {
+    gap: 0.6rem;
+  }
+  main .view1 .bottom .text h1 {
+    font-size: 3.6rem;
+  }
+  main .view1 .bottom .text p {
+    width: 70%;
+    font-size: 1.2rem;
+  }
+  main .view1 .bottom .text button {
+    margin-top: 30px;
+    font-size: 0.8rem;
+  }
+  main .values {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr;
+    padding: 2rem 8rem;
+    gap: 1rem;
+  }
+  main .values div span {
+    font-size: 0.75rem;
+  }
+  main .values div p {
+    font-size: 3.5rem;
+  }
+  main .view2,
+  main .view3 {
+    flex-direction: row;
+    padding: 1rem 3.5rem;
+  }
+  main .view2 .bottom,
+  main .view2 .top,
+  main .view3 .bottom,
+  main .view3 .top {
+    width: 50%;
+  }
+  main .view2 .top,
+  main .view3 .top {
+    padding: 3.5rem;
+    justify-content: space-between;
+  }
+  main .view2 .top .label,
+  main .view3 .top .label {
+    font-size: 0.8rem;
+  }
+  main .view2 .top .text,
+  main .view3 .top .text {
+    gap: 0.6rem;
+  }
+  main .view2 .top .text h1,
+  main .view3 .top .text h1 {
+    width: 80%;
+    font-size: 2.7rem;
+  }
+  main .view2 .top .text p,
+  main .view3 .top .text p {
+    width: 90%;
+    font-size: 1.1rem;
+  }
+  main .view2 .top .text button,
+  main .view3 .top .text button {
+    margin-top: 30px;
+    font-size: 0.8rem;
+  }
+  main .view3 {
+    flex-direction: row-reverse;
+  }
+  main .team {
+    padding: 1rem 3.5rem;
+  }
+  main .team .head {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+  main .team .head h2 {
+    font-size: 3rem;
+  }
+  main .team .head button {
+    font-family: "Roboto";
+    color: var(--heading-color);
+    text-transform: uppercase;
+    letter-spacing: 0.03rem;
+    font-size: 1rem;
+    opacity: 0.9;
+    background: none;
+    border: none;
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+  }
+  main .team .head button i {
+    width: -moz-fit-content;
+    width: fit-content;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background-color: #292929;
+    border-radius: 50%;
+    border: 1px solid rgba(244, 242, 237, 0.3921568627);
+    font-size: 18px;
+    rotate: 225deg;
+  }
+  main .team .members {
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 1fr;
+    gap: 1rem;
+  }
+  main .team .members .member1 div:nth-child(1) i,
+  main .team .members .member2 div:nth-child(1) i,
+  main .team .members .member3 div:nth-child(1) i {
+    width: 40px;
+    height: 40px;
+    font-size: 1rem;
+    font-family: "Satoshi";
+    background: transparent;
+  }
+  main .team .members .member1 div:nth-child(2),
+  main .team .members .member2 div:nth-child(2),
+  main .team .members .member3 div:nth-child(2) {
+    padding: 0.9rem 1rem;
+  }
+  main .team .members .member1 div:nth-child(2) p:nth-child(1),
+  main .team .members .member2 div:nth-child(2) p:nth-child(1),
+  main .team .members .member3 div:nth-child(2) p:nth-child(1) {
+    font-size: 1.1rem;
+  }
+  main .team .members .member1 div:nth-child(2) p:nth-child(2),
+  main .team .members .member2 div:nth-child(2) p:nth-child(2),
+  main .team .members .member3 div:nth-child(2) p:nth-child(2) {
+    font-size: 0.8rem;
+  }
+  main .view4 {
+    flex-direction: row;
+    padding: 1rem 3.5rem;
+  }
+  main .view4 .bottom,
+  main .view4 .top {
+    width: 50%;
+  }
+  main .view4 .bottom {
+    padding: 3.5rem;
+    justify-content: space-between;
+  }
+  main .view4 .bottom .label {
+    font-size: 0.8rem;
+  }
+  main .view4 .bottom div {
+    gap: 0.6rem;
+  }
+  main .view4 .bottom div h1 {
+    font-size: 2.8rem;
+  }
+  main .view4 .bottom .text button {
+    margin-top: 30px;
+    font-size: 0.8rem;
+  }
+  main .contact {
+    padding: 1rem 3.5rem;
+  }
+  main .contact div {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: end;
+    padding: 3rem;
+  }
+  main .contact div div {
+    justify-content: flex-start;
+    align-items: flex-start;
+  }
+  main .contact div div h2 {
+    font-size: 4.5rem;
+    width: 70%;
+  }
+  main .contact div button {
+    width: 10%;
+    padding: 1rem 1rem;
+    font-size: 0.7rem;
+  }
+  main footer {
+    grid-template-columns: 20% 80%;
+    grid-template-rows: 80% 20%;
+    grid-template-areas: "left top-right" "left bottom-right";
+    padding: 1rem 3.5rem;
+  }
+  main footer .left {
+    padding: 2rem;
+  }
+  main footer .left img {
+    width: 20%;
+  }
+  main footer .left div i {
+    width: 40px;
+    height: 40px;
+  }
+  main footer .top-right {
+    flex-direction: row;
+    padding-right: 18rem;
+  }
+  main footer .top-right ul h3 {
+    font-size: 1.2rem;
+  }
+  main footer .top-right ul li {
+    font-size: 0.8rem;
+    margin-top: 1.6rem;
+  }
+  main footer .top-right ul .more {
+    width: 100%;
+  }
+  main footer .bottom-right {
+    padding: 1rem 2rem;
+    flex-direction: row;
+  }
+  main footer .bottom-right button {
+    font-size: 0.9rem;
+  }
+  main footer .bottom-right button i {
+    width: 35px;
+    height: 35px;
+  }
+}/*# sourceMappingURL=style.css.map */
